@@ -1,0 +1,6 @@
+{
+  "name": "مێژوویا کوردان",
+  "description": "ئەرشیفێ مێژوویا کوردان، کارەساتا ئەنفالێ، کیمیابارانا هەڵەبجە، کۆچا ملیۆنی و بەرخودان ب کوردی بادینی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
